@@ -25,8 +25,8 @@ const About: React.FC = () => {
             <p>
               I enjoy solving engineering problems, designing efficient database
               structures, implementing secure application logic and writing
-              maintainable code. I'm also experienced in working with modern
-              development tools, testing and deployment workflows.
+              maintainable code. I&apos;m also experienced in working with
+              modern development tools, testing and deployment workflows.
             </p>
           </Reveal>
           <Reveal delay={240}>

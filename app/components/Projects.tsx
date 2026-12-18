@@ -189,71 +189,71 @@ const konfam: Project = {
 /* LAMEDCASH                                                           */
 /* ------------------------------------------------------------------ */
 
-const lamedcash: Project = {
-  title: "LAMEDCASH",
-  overview:
-    "I designed, built and deployed the whole system: the mobile app and the REST API behind it. It focuses on security, real-time interaction through user posts, list creation and financial transactions.",
-  image: "/lamedcash.png",
-  video:
-    "https://drive.google.com/file/d/18WdJHDzuxKAcB-6T2RUcPjdAjTqPSnYf/view?usp=sharing",
-  frontend: {
-    label: "Frontend",
-    summary: "The mobile app.",
-    icon: <Smartphone size={18} />,
-    stack: ["React Native", "Tailwind CSS", "Redux"],
-    features: [
-      {
-        title: "Screens",
-        text: "Registration, login, PIN setup and password reset.",
-      },
-      {
-        title: "Other Screens",
-        text: "Dashboard: deposits and withdrawals with transaction history updating in real time.\n\nCommunity Feed: post updates and interact through comments and likes.\n\nPersonalisation & Feedback: light and dark themes, profile picture updates and language switching, haptic feedback on interactions, and custom toast messages for key actions.",
-      },
-    ],
-    repo: "https://github.com/dikehprosper/lamedcashapp",
-  },
-  backend: {
-    label: "Backend",
-    summary: "The API.",
-    icon: <Server size={18} />,
-    stack: [
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "Multer",
-      "Sharp",
-      "Nodemailer",
-    ],
-    features: [
-      {
-        title: "Authentication and security",
-        text: "JWT sessions, bcrypt.js password hashing and two-factor authentication (TOTP).",
-      },
-      {
-        title: "PIN verification",
-        text: "A second security layer using the PIN each user registers.",
-      },
-      {
-        title: "Secure transactions",
-        text: "Endpoints for deposits, transfers and withdrawals, with a full transaction history.",
-      },
-      {
-        title: "Referral system",
-        text: "Unique referral links that encourage user growth.",
-      },
-      {
-        title: "Community feed",
-        text: "Logic for Users to post updates and interact through comments and likes.",
-      },
-      {
-        title: "Notifications and uploads",
-        text: "Push notifications, email alerts through Nodemailer, and image handling with Multer and Sharp.",
-      },
-    ],
-    repo: "https://github.com/dikehprosper/TheBetFundrAppBackend",
-  },
-};
+// const lamedcash: Project = {
+//   title: "LAMEDCASH",
+//   overview:
+//     "I designed, built and deployed the whole system: the mobile app and the REST API behind it. It focuses on security, real-time interaction through user posts, list creation and financial transactions.",
+//   image: "/lamedcash.png",
+//   video:
+//     "https://drive.google.com/file/d/18WdJHDzuxKAcB-6T2RUcPjdAjTqPSnYf/view?usp=sharing",
+//   frontend: {
+//     label: "Frontend",
+//     summary: "The mobile app.",
+//     icon: <Smartphone size={18} />,
+//     stack: ["React Native", "Tailwind CSS", "Redux"],
+//     features: [
+//       {
+//         title: "Screens",
+//         text: "Registration, login, PIN setup and password reset.",
+//       },
+//       {
+//         title: "Other Screens",
+//         text: "Dashboard: deposits and withdrawals with transaction history updating in real time.\n\nCommunity Feed: post updates and interact through comments and likes.\n\nPersonalisation & Feedback: light and dark themes, profile picture updates and language switching, haptic feedback on interactions, and custom toast messages for key actions.",
+//       },
+//     ],
+//     repo: "https://github.com/dikehprosper/lamedcashapp",
+//   },
+//   backend: {
+//     label: "Backend",
+//     summary: "The API.",
+//     icon: <Server size={18} />,
+//     stack: [
+//       "Node.js",
+//       "Express.js",
+//       "MongoDB",
+//       "Multer",
+//       "Sharp",
+//       "Nodemailer",
+//     ],
+//     features: [
+//       {
+//         title: "Authentication and security",
+//         text: "JWT sessions, bcrypt.js password hashing and two-factor authentication (TOTP).",
+//       },
+//       {
+//         title: "PIN verification",
+//         text: "A second security layer using the PIN each user registers.",
+//       },
+//       {
+//         title: "Secure transactions",
+//         text: "Endpoints for deposits, transfers and withdrawals, with a full transaction history.",
+//       },
+//       {
+//         title: "Referral system",
+//         text: "Unique referral links that encourage user growth.",
+//       },
+//       {
+//         title: "Community feed",
+//         text: "Logic for Users to post updates and interact through comments and likes.",
+//       },
+//       {
+//         title: "Notifications and uploads",
+//         text: "Push notifications, email alerts through Nodemailer, and image handling with Multer and Sharp.",
+//       },
+//     ],
+//     repo: "https://github.com/dikehprosper/TheBetFundrAppBackend",
+//   },
+// };
 
 /* ------------------------------------------------------------------ */
 /* Core starter templates (one shared frontend, two backends)          */
