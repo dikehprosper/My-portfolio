@@ -46,7 +46,7 @@ const digishelf: Project = {
   livelink: "https://digishelf-five.vercel.app/",
   image: "/digishelf.png",
   overview:
-    "I built a full-stack marketplace where customers can discover and purchase digital products, creators can run their storefronts, and admins can manage the platform.",
+    "I am building a full-stack marketplace where customers can discover and purchase digital products, creators would be able to run their storefronts, and admins can manage the platform.",
   frontend: {
     label: "Frontend",
     summary: "The storefront, creator studio and admin console.",
@@ -120,7 +120,7 @@ const konfam: Project = {
   image: "/konfam.png",
   livelink: "https://konfam-rust.vercel.app/",
   overview:
-    "I built Konfam as a full-stack prediction markets platform. Users can explore markets, trade on outcomes, and manage their portfolio through a responsive web app backed by a custom API.",
+    "I am building Konfam, a full-stack prediction markets platform. Users would be able to explore markets, trade on outcomes, and manage their portfolio through a responsive web app backed by a custom API.",
   frontend: {
     label: "Frontend",
     summary: "The responsive web application.",
