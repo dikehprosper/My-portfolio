@@ -31,9 +31,9 @@ const About: React.FC = () => {
           </Reveal>
           <Reveal delay={240}>
             <p>
-              I'm passionate about building reliable software, collaborating
-              with other engineers, learning from experienced teams and
-              contributing to products that solve real-world problems.
+              I&apos;m passionate about building reliable software,
+              collaborating with other engineers, learning from experienced
+              teams and contributing to products that solve real-world problems.
             </p>
           </Reveal>
         </div>
