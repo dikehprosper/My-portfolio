@@ -3,33 +3,37 @@ import Reveal from "./Reveal";
 
 const About: React.FC = () => {
   return (
-    <section id="about" className="border-t border-line py-28">
-      <div className="mx-auto grid max-w-5xl gap-10 px-6 md:grid-cols-[1fr_2fr] md:gap-16">
+    <section id='about' className='border-t border-line py-28'>
+      <div className='mx-auto grid max-w-5xl gap-10 px-6 md:grid-cols-[1fr_2fr] md:gap-16'>
         <Reveal>
-          <h2 className="font-serif text-3xl tracking-tight md:text-4xl">
+          <h2 className='font-serif text-3xl tracking-tight md:text-4xl'>
             About
           </h2>
         </Reveal>
 
-        <div className="space-y-6 text-lg leading-relaxed text-muted">
+        <div className='space-y-6 text-lg leading-relaxed text-muted'>
           <Reveal delay={80}>
             <p>
-              I&apos;m a result-driven full stack software engineer. I build
-              scalable, secure and intuitive web and mobile applications that
-              solve real business problems.
+              I&apos;m a result-driven Software Engineer with practical
+              experience building web applications and backend solutions. I
+              specialize in Node.js, Express.js, TypeScript, JavaScript,
+              PostgreSQL and MongoDB, with a focus on REST API development and
+              scalable backend architecture.
             </p>
           </Reveal>
           <Reveal delay={160}>
             <p>
-              I work on both the frontend and the backend, using modern tools
-              and good engineering habits. I do my best work in teams that care
-              about collaboration and attention to detail.
+              I enjoy solving engineering problems, designing efficient database
+              structures, implementing secure application logic and writing
+              maintainable code. I'm also experienced in working with modern
+              development tools, testing and deployment workflows.
             </p>
           </Reveal>
           <Reveal delay={240}>
             <p>
-              I pair technical depth with user-centred design, so what I ship is
-              fast, clear and easy to use.
+              I'm passionate about building reliable software, collaborating
+              with other engineers, learning from experienced teams and
+              contributing to products that solve real-world problems.
             </p>
           </Reveal>
         </div>

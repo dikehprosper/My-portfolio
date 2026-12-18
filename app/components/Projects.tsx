@@ -387,11 +387,11 @@ const corePostgres: Project = {
 };
 
 const projects: Project[] = [
-  digishelf,
-  konfam,
   coreMongo,
   corePostgres,
-  lamedcash,
+  digishelf,
+  konfam,
+  // lamedcash,
 ];
 
 /* ------------------------------------------------------------------ */
